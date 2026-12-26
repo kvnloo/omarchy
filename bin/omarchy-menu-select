@@ -89,6 +89,10 @@ while (( $# > 0 )); do
           echo "omarchy-menu-select: unknown option: $1" >&2
           exit 1
           ;;
+        *)
+          echo "omarchy-menu-select: unknown option: $1" >&2
+          exit 1
+          ;;
       esac
       shift
     done
